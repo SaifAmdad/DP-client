@@ -1,0 +1,221 @@
+.heroContainer {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #010c08be;
+  padding: 0 5vw;
+}
+
+.heroStyle {
+  background-image: var(--bg1);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  /* animation: bgFade 12s linear infinite; */
+}
+
+/* @keyframes bgFade {
+  0% {
+    opacity: 1;
+    background-image: var(--bg1);
+  }
+  33% {
+    opacity: 1;
+    background-image: var(--bg2);
+  }
+  66% {
+    opacity: 1;
+    background-image: var(--bg3);
+  }
+  100% {
+    opacity: 1;
+    background-image: var(--bg1);
+  }
+} */
+
+/* --Hero end -------------------- */
+.section {
+  margin: 50px auto 0 auto;
+  width: 95%;
+  border-bottom: 1px solid gray;
+  padding-bottom: 60px;
+}
+.sectionContainer {
+  background-color: #eeeeee;
+  margin: 50px auto;
+  width: 95%;
+  padding: 40px 0;
+  border-radius: 20px;
+  box-shadow: 1px 1px 3px gray;
+}
+.sectionContainerDark {
+  background-color: #003458;
+  margin: 50px auto;
+  width: 95%;
+  padding: 40px 0;
+  border-radius: 20px;
+  box-shadow: 1px 1px 3px gray;
+  color: white;
+}
+
+.sectionTitle {
+  font-family: Tiro Bangla;
+  color: #025591;
+  font-size: 7vw;
+  text-align: center;
+}
+.sectionTitleDark {
+  font-family: Tiro Bangla;
+  color: #ffffff;
+  font-size: 7vw;
+  text-align: center;
+}
+.hr {
+  border: 1px solid #025591;
+  width: 180px;
+  margin: 20px auto;
+  border-radius: 20px;
+}
+.hr1 {
+  border: 1px solid #ffffff;
+  width: 180px;
+  margin: 20px auto;
+  border-radius: 20px;
+}
+/* ==Footer ======================= */
+footer {
+  background-color: black;
+  color: white;
+  padding: 10px;
+}
+/* ===achievCard=============================== */
+.achievCard {
+  font-family: Tiro Bangla;
+  width: 80%;
+  margin: 0 5px;
+  border: 1px solid gray;
+  box-shadow: 1px 1px 3px gray;
+  border-radius: 10px;
+  text-align: center;
+  border-top: #025591 5px solid;
+  padding: 15px 0;
+}
+
+.achievCard img {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  border-radius: 50%;
+}
+/* ===sheba=============================== */
+.shebaCard {
+  font-family: Tiro Bangla;
+  width: 95%;
+  margin: 0 auto;
+  border: 1px solid gray;
+  box-shadow: 1px 1px 3px gray;
+  border-radius: 10px;
+}
+
+/* == dayitto / Responsibility ===================== */
+
+.dayittoCard {
+  font-family: Tiro Bangla;
+  width: 90%;
+  margin: 15px auto;
+  border-left: 5px solid #025591;
+  border-radius: 5px;
+  background-color: #eeeeee;
+}
+
+/* ==About====================================== */
+.aboutCard {
+  font-family: Tiro Bangla;
+  border-radius: 10px;
+  box-shadow: 1px 1px 3px gray;
+  width: 95%;
+  margin: 0 auto;
+}
+
+.boishistoCard {
+  font-family: Tiro Bangla;
+  width: 90%;
+  margin: 15px auto;
+  border-left: 5px solid #025591;
+  border-radius: 5px;
+  background-color: #eeeeee;
+}
+.prokolpoCark {
+  font-family: Tiro Bangla;
+  width: 90%;
+  margin: 15px auto;
+  border-left: 1px solid #ffffff;
+  border-radius: 5px;
+  background-color: #003d699d;
+}
+.gQuestionCard {
+  font-family: Tiro Bangla;
+  width: 90%;
+  margin: 15px auto;
+  border: none;
+  border-bottom: 2px solid gray;
+  border-radius: 5px;
+  background-color: #eeeeee;
+}
+
+/* Member profile ================== */
+
+.profileHeader {
+  background-image: url("https://www.dubayt.ae/uploads/custom-images/blog-img-2024-10-20-03-23-06-8522.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* == contact cards */
+.contactCard {
+  display: flex;
+  width: 90%;
+  margin: 10px auto;
+  border-radius: 10px;
+  align-items: center;
+  box-shadow: gray 1px 1px 6px;
+  padding: 10px 0;
+}
+.contactCard img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+/* ---- table of deposits */
+.table-responsive {
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background-color: #fff;
+  z-index: 5;
+}
+
+/* Admins ================ */
+.adminsCard {
+  width: 90%;
+  margin: 0 auto;
+  padding: 15px 5px 0 5px;
+  border: #9ad5ffcc solid 1px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 5px gray;
+}
+.adminsCard img {
+  width: 40vw;
+  height: 45vw;
+  border-radius: 10px;
+  border: 3px solid #003458;
+  margin: 5px auto;
+}
