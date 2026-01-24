@@ -22,7 +22,7 @@ function Navbar() {
             <img
               src="logo.png"
               alt=""
-              srcset=""
+              srcSet=""
               style={{ width: "35px", marginRight: "10px" }}
             />{" "}
             Dubai Properties

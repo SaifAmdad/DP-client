@@ -6,6 +6,20 @@ import Hero from "./Hero";
 import Download from "./Download";
 
 function Deposits() {
+  const months = [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ];
   const context = useContext(DPContext);
   const { webContant, deposits, getDeposits, depositsLoading } = context;
   useEffect(() => {
@@ -75,9 +89,19 @@ function Deposits() {
               <th scope="col" className="text-center fs-5">
                 Name
               </th>
+              {months.map((month) => {
+                return (
+                  <th scope="col" className="text-center fs-5" key={month}>
+                    {month}
+                  </th>
+                );
+              })}
+
+              {/* 
               <th scope="col" className="text-center fs-5">
                 Jan
               </th>
+              
               <th scope="col" className="text-center fs-5">
                 Feb
               </th>
@@ -110,8 +134,8 @@ function Deposits() {
               </th>
               <th scope="col" className="text-center fs-5">
                 Dec
-              </th>
-              <th scope="col" className="text-center fs-5">
+              </th> */}
+              <th scope="col" className="text-center fs-5 fw-bold">
                 Total
               </th>
             </tr>
@@ -161,10 +185,18 @@ function Deposits() {
                     )}
                   </th>
                   <td
-                    style={{
-                      fontFamily: "Tiro Bangla",
-                      fontSize: "4.5vw",
-                    }}
+                    style={
+                      member.name !== "Total"
+                        ? {
+                            fontFamily: "Tiro Bangla",
+                            fontSize: "4.5vw",
+                          }
+                        : {
+                            fontFamily: "Tiro Bangla",
+                            fontSize: "4.5vw",
+                            fontWeight: "bold",
+                          }
+                    }
                   >
                     <Link
                       key={i}
@@ -176,9 +208,19 @@ function Deposits() {
                       {member.name}
                     </Link>
                   </td>
-                  <td className="px-3">
+                  {months.map((month) => {
+                    return (
+                      <td className="px-3" key={month}>
+                        <span
+                          style={{ fontFamily: "Roboto", fontSize: "20px" }}
+                        >
+                          {member[`${month.toLowerCase()}_${year}`]}
+                        </span>
+                      </td>
+                    );
+                  })}
+                  {/* <td className="px-3">
                     <span style={{ fontFamily: "Roboto", fontSize: "20px" }}>
-                      {" "}
                       {year === 25 ? member.jan_25 : member.jan_26}
                     </span>
                   </td>
@@ -247,9 +289,14 @@ function Deposits() {
                       {" "}
                       {year === 25 ? member.dec_25 : member.dec_26}
                     </span>
-                  </td>
+                  </td> */}
                   <th className="px-3">
-                    <span style={{ fontFamily: "Roboto", fontSize: "20px" }}>
+                    <span
+                      style={{
+                        fontFamily: "Roboto",
+                        fontSize: "20px",
+                      }}
+                    >
                       {" "}
                       {year === 25 ? member.total_25 : member.total_26}
                     </span>
